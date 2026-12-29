@@ -29,7 +29,7 @@ Christiaan is a legal advisor and photographer who wanted to sell photographs un
 ## How it fits together
 
 ```mermaid
-flowchart LR
+flowchart TB
     V([Visitor]) --> C[Caddy<br/>HTTPS]
     A([Owner]) --> C
     C --> W[Next.js<br/>store and admin]
