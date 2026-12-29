@@ -11,7 +11,7 @@ A live photography store in English and Dutch, designed, built and deployed by o
 
 ## The job
 
-Christiaan is a legal advisor and photographer who wanted to sell his photographs under his own brand. Visitors needed a calm, premium shop. He needed to run all of it himself, without a developer.
+Christiaan is a legal advisor and photographer who wanted to sell photographs under a brand of their own. Visitors needed a calm, premium shop, and Christiaan needed to run all of it without a developer.
 
 ## What I built
 
